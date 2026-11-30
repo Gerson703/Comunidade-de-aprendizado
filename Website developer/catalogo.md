@@ -9,4 +9,4 @@ Neste modelo vamos dividir em três partes uma ligada a outra sendo assim:
 - [Css3](/Web\developer/Css3/introducao.md)
 - [JavaScript](/Web\developer/JavaScript/introducao.md)
 
-também disponibilizamos o [ReactJs](/Framework/ReactJs) caso pretenda em desenvolver web app limpo e sofisticado para vendas, projetos ou outeos.
+também disponibilizamos o [ReactJs](/Framework/ReactJs) caso pretenda em desenvolver web app limpo e sofisticado para vendas, projetos ou outros.
