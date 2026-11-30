@@ -5,7 +5,7 @@ Encontre aulas simplificadas das linfuagens de programação. taís como:
 - [Java do básico ao avançado](/java/catalogo.md)
 - [Python iniciantes](/python/catalogo.md)
 - [C - Programa orientada a objectos](/science\computer/catalogo.md)
-- [WebDevelopment - Html,Css e JavaScript](/Website\ developer/catalogo.md)
+- [WebDevelopment - Html,Css e JavaScript](/Website/catalogo.md)
 - [Framework - ReactJs](/Framework/catalogo.md)
 - [Introdução ao Linux](/linux/catalogo.md)
 - [GitHub](/Git/catalogo.md)
