@@ -1,1 +1,1 @@
-![Logo Portugol](/pictures/portugol.jfif)
+![Logo Portugol](/pictures/logica_porgramacao.jfif)
