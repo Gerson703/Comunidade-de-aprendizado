@@ -5,7 +5,7 @@ Antes de começar, gostaria de apontar os pontos que serão abordados aqui.
 
 ## O que vamos aprender sobre lógica de programação
 
-1. [Introdução a lógica de programação e algoritmo](/a.md)
+1. [Introdução a lógica de programação e algoritmo](/page_2.md)
 2. [Variáveis, tipos de dados e atribuicçao]()
 3. [Operadores matematicos e logicos]()
 4. [Estrutras de condicao(decisão)]()
