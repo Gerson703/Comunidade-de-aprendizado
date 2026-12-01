@@ -1,3 +1,5 @@
+[Logo da comunidade](/pictures/logo.jpeg)
+
 # Comunidade de aprendizado
 
 Este repositório abriga ensimanetos em programação, nosso objetivo é ajudar os iniciantes a entender sobre esta area.
@@ -14,4 +16,23 @@ Esta é uma lista do que podes aprender.
 
 Também disponibilizamos a nossa biblioteca de **Framework** que podes utilizar em diferentes areas:
 
-$\color{green}{\text{✔ [Portal Online](https://exemplo.com) (Disponível)}}$
+#### Python Framework
+
+- [Pandas]()
+- [FastAPI]()
+- [Flask]()
+
+#### Java Framework
+
+- [Spring Boot]()
+- [Quarkus]()
+- [Jakarta]()
+
+#### Javascript Framework
+
+- [React JS]()
+- [Next.js]()
+- [Express.js]()
+- [NestJs]()
+
+**__Nota__**: Este repositório é recente e ainda não possui todos os conteúdos, pois lançamos novos conteúdos diariamente.
