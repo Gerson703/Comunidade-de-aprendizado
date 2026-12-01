@@ -41,6 +41,6 @@ Uma pagina html5 válida deve ser constituida:
 
 ```
 
-Para abordamos o Html5 de forma ordenada, apresento dois pontos:[cabeçalho](/Web\developer/html5/head.md) e o [corpo](body.md) o que vai nos ajudar a entender como cada parte é estruturada.
+Para abordamos o Html5 de forma ordenada, apresento dois pontos:[cabeçalho](/website/html5/head.md) e o [corpo](body.md) o que vai nos ajudar a entender como cada parte é estruturada.
 
 **nota:** No Html5 existem tags que não podem fazer parte do `head` como no `body`, esss tags estão abordadas na linha acima.
