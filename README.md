@@ -1,4 +1,4 @@
-[Logo da comunidade](/pictures/logo.jpeg)
+![Logo da comunidade](/pictures/logo.jpeg)
 
 # Comunidade de aprendizado
 
