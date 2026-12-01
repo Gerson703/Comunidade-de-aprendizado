@@ -1,6 +1,7 @@
 # 1.Introdução a lógica de programação  algoritmo
 
-## O que é Logica de programação
+## O que é Algoritmo 
+
 Um **Algoritmo** é uma sequência ordenada instruções executáveis que
 resolve um problema  ou realiza uma tarefa. No contexto da computação, o computador
 não interpreta intenções: ele executa literalmente cada comando na ordem definida pelo
