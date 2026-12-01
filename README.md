@@ -1,12 +1,13 @@
-# Comunidade-de-aprendizado
+# Comunidade de aprendizado
 
-Junte-se comigo nessa jornada de aprendizado na area de programação.
+Este repositório abriga ensimanetos em programação, nosso objetivo é ajudar os iniciantes a entender sobre esta area.
 
-Encontre aulas simplificadas das linfuagens de programação. taís como:
+Para aprender aqui nessa comunidade, não precisa ter os conhecimentos já que vias aprender do zero, mas tens que saber em que area queres atuar para não estudar várias linguagens e não saber o que fazer com elas.
 
--   [WebDevelopment - Html,Css e JavaScript](/website/catalogo.md)
--   [Framework - ReactJs](/Framework/catalogo.md)
--   [GitHub](/Git/catalogo.md)
--   [Criação e utilização de API's](/API/catalogo.md)
+Esta é uma lista do que podes aprender.
 
-Estes são os conteudos abordados nesse repositório. Para mais conteudos deixe-me um comentário.
+- [Html5, Css3 e Javascript]() Desenvolvimento web
+- [Python]() Criação de scripts, ferramentas de automação ou uso no Backend
+- [Java]() Desenvolvimento de softwares empresarias
+- [C, C++]() Games engine, Drivers, softwares para Windows ou Mac.
+- [Portugol]() Linguagem de algoritmo <b style="color: red;">Disponivel</b>
