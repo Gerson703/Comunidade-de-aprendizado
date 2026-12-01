@@ -11,7 +11,7 @@ Esta é uma lista do que podes aprender.
 - ~~[Html5, Css3 e Javascript]()~~ Desenvolvimento web **Coming soon**
 - ~~[Python]()~~ Criação de scripts, ferramentas de automação ou uso no Backend **Coming soon**
 - ~~[Java]()~~ Desenvolvimento de softwares empresarias **Coming soon**
-- ~~[C, C]~~ Games engine, Drivers, softwares para Windows ou Mac. **Coming soon**
+- ~~[C, C]()~~ Games engine, Drivers, softwares para Windows ou Mac. **Coming soon**
 - [Portugol](/Algoritmo/Portugol/Page_1.md) Linguagem de algoritmo **Available**
 
 Também disponibilizamos a nossa biblioteca de **Framework** que podes utilizar em diferentes areas:
