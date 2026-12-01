@@ -10,4 +10,8 @@ Esta é uma lista do que podes aprender.
 - [Python]() Criação de scripts, ferramentas de automação ou uso no Backend
 - [Java]() Desenvolvimento de softwares empresarias
 - [C, C++]() Games engine, Drivers, softwares para Windows ou Mac.
-- [Portugol]() Linguagem de algoritmo <b style="color: red;">Disponivel</b>
+- [Portugol]() Linguagem de algoritmo
+
+Também disponibilizamos a nossa biblioteca de **Framework** que podes utilizar em diferentes areas:
+
+$\color{green}{\text{✔ [Portal Online](https://exemplo.com) (Disponível)}}$
