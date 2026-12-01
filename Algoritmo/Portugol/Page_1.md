@@ -1,1 +1,1 @@
-![Logo Portugol](/pictures/portugol.jiff)
+![Logo Portugol](/pictures/portugol.jfif)
