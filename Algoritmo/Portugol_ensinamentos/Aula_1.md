@@ -40,19 +40,20 @@ No Portugol: Usamos o comando ```escreva()```.
 
 Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
 
-## Resumo
-
-No portugol existe três etapas de decisão, **Entrada, Processamento e Saida**.
-
-Cada uma delas possui o seu comnado para executar sendo:
-
-- **Entrada**```leia(tipo_valor)```: usado para armazenar um tipo de dados dentro de uma variavel.
-
-- **Processamento**```soma= 1 + 1```: ele toma a decisão fazendo assim uma soma ou uma decisão.
-
-- **Saida**```escreva("texto" ou Valor)```: escreve o texto na tela indicado pelo usuario ou de uma variavel.
-
-##  Variaveis e constantes
+ ``` portugol
+ ## Resumo
+ 
+ No portugol existe três etapas de decisão, **Entrada, Processamento e Saida**.
+ 
+ Cada uma delas possui o seu comnado para executar sendo:
+ 
+ - **Entrada**```leia(tipo_valor)```: usado para armazenar um tipo de dados dentro de uma variavel.
+ 
+ - **Processamento**```soma= 1 + 1```: ele toma a decisão fazendo assim uma soma ou uma decisão.
+ 
+ - **Saida**```escreva("texto" ou Valor)```: escreve o texto na tela indicado pelo usuario ou de uma variavel.
+```
+## Variaveis e constantes
 
 **O que é uma Variável?**
 
