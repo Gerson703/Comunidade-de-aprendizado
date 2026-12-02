@@ -2,7 +2,7 @@
 
 ## Índice
 
-1. [Entrada, Processamento e saida](#entrada-processamento-e-saida)
+1. [Entrada, Processamento e saida](#entrada-processamentos-e-saida)
     - [Entrada de dados](##entrada-de-dados)
     - [Processamento](##processamento)
     - [Saida de dados](##saida-de-dados)
