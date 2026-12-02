@@ -1,8 +1,11 @@
 # O cerebro do computador(Dados e tomadas de decisao)
 
-Índice
+## Índice
 
 1. [Entrada, Processamento e saida](#entrada-processamento-e-saida)
+2. [Variaveis e constantes](#variaveis-e-constantes)
+3. [Estrutura de um programa em portugol](#Estrutura-de-um-programa-em-portugol)
+---
 
 O cérebro de um computador funciona basicamente através de três etapas fundamentais: 
 
