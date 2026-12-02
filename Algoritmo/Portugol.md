@@ -4,7 +4,7 @@
 
 Índice
 1. O cerebro do computador(Dados e tomadas de decisao)
-    - [Entrada, processamento e saida]()
+    - [Entrada, processamento e saida](/Algoritmo/Portugol/Aula_1.md)
     - [Variaveis e constantes]()
     - [Tipos primitivos]()
     - [Tabela Booleana]()

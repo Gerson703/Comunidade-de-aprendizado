@@ -86,3 +86,28 @@ Se você tentar alterar o valor dela durante o programa, o computador dá um err
 **No Portugol**: Usamos a palavra ```const``` antes de declarar o dado.
 
 **Exemplo**: ```const real PI = 3.1416```
+
+## Estrutura de um programa em portugol
+
+Todo programa escrito em Portugol (seguindo o padrão do Portugol Studio) segue uma "esqueleto" ou estrutura padrão obrigatória. 
+
+Pense nisso como as regras de formatação de uma redação: se faltar uma parte, o computador não entende.
+
+Veja a estrutura fundamental:
+
+``` portugol
+
+programa
+
+{
+  funcao inicio()
+    {
+        // 1. ÁREA DE DECLARAÇÃO DE VARIÁVEIS
+        // Exemplo: inteiro idade
+        
+        // 2. ÁREA DE COMANDOS (O que o programa faz passo a passo)
+        // Exemplo: escreva("Olá, mundo!")
+    }
+}
+
+```
