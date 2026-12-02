@@ -7,6 +7,8 @@
     - [Processamento](#processamento)
     - [Saida de dados](#saída-de-dados)
 2. [Variaveis e constantes](#variaveis-e-constantes)
+    - [O que é uma variável](o-que-é-uma-variável-)
+    - [O que é uma constante](o-que-é-uma-constante)
 3. [Estrutura de um programa em portugol](#Estrutura-de-um-programa-em-portugol)
 ---
 
@@ -65,7 +67,7 @@ Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
 ```
 ## Variaveis e constantes
 
-**O que é uma Variável?**
+## **O que é uma Variável?**
 
 Uma variável é um espaço na memória do computador criado para guardar um valor que pode mudar ao longo do tempo (por exemplo: a pontuação de um jogo, a idade de uma pessoa, o dinheiro na conta).
 
@@ -85,7 +87,7 @@ Antes de criar uma variável, precisamos dizer ao computador qual é o tipo dela
 
 - **logico**:Valores verdadeiros ou falso ```logico sexo = verdadeiro```
 
-**O que é uma Constante?**
+## **O que é uma Constante?**
 
 Uma constante também é um espaço na memória, mas com uma regra rígida:*o valor nunca muda depois que é definido*.
 
