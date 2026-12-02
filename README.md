@@ -16,7 +16,7 @@ Esta é uma lista do que podes aprender.
 
 - ~~[C, C]()~~ Games engine, Drivers, softwares para Windows ou Mac. **Coming soon**
 
-- [Portugol](/Algoritmo/Portugol/Page_1.md) Linguagem de algoritmo **Available**
+- [Portugol](/Algoritmo/Portugol.md) Linguagem de algoritmo **Available**
 
 Também disponibilizamos a nossa biblioteca de **Framework** que podes utilizar em diferentes areas:
 

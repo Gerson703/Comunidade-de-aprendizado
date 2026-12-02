@@ -1,24 +1,39 @@
-![Logo Logica de programação](/pictures/logica_programacao.jfif)
+# O cerebro do computador(Dados e tomadas de decisao)
 
-# Introdução a logica de programação
+O cérebro de um computador funciona basicamente através de três etapas fundamentais: 
 
-Índice
-1. O cerebro do computador(Dados e tomadas de decisao)
-    - [Entrada, processamento e saida]()
-    - [Variaveis e constantes]()
-    - [Tipos primitivos]()
-    - [Tabela Booleana]()
-    - [Estruturas condicionais]()
-3. Automatização e organização(Ciclos e estruturas de dados)
-    - [Contadores e acumuladores]()
-    - [Condições de paragem]()
-    - [Estrutura de repetição]()
-    - [Estruturas de repetição]()
-    - [Indices e posições(Array, Listas)]()
-    - [Matrizes(Listas bidimensionais)]()
-5. Modularidade e pensamentos computacional(Funções)
-    - [Decomposição]()
-    - [Abstração]()
-    - [Assinatura de uma funcao(entrada e saida)]()
-    - [DRY(Dont repeat yourself)]()
-    - [Rastreio de codigo(Teste de mesa)]()
+- Entrada (receber dados)
+
+- Processamento (calcular e tomar decisões)
+
+- Saída (mostrar o resultado).
+
+No Portugol, estruturamos essa lógica para que o computador saiba exatamente o que fazer.
+
+## Entrada, processamento e saida
+
+1. Entrada de Dados
+
+O computador não sabe nada até que você diga a ele.
+
+A **Entrada** é o momento em que o programa recebe informações de fora (do teclado, mouse, microfone ou arquivo) e as guarda em variáveis (pequenas "caixas" na memória).
+
+No Portugol: Usamos o comando ```leia()```.
+  
+  - **Exemplo**: ```leia(nota)``` O computador pausa, espera você digitar um número e guarda esse valor dentro da caixa chamada nota.
+
+2. Processamento e Decisão
+
+É aqui que o "cérebro" (a CPU) realmente trabalha. 
+
+O computador pega os dados guardados nas variáveis para fazer contas matemáticas ou tomar decisões lógicas baseadas em condições.
+
+- Cálculos: Somar notas, calcular descontos, converter moedas ```(media = (nota1 + nota2) / 2)```.
+
+- Tomadas de Decisão: O computador avalia se algo é verdadeiro ou falso para escolher qual caminho seguir. No Portugol, usamos as palavras ```se``` e ```senao```.
+
+3. Saída de Dados
+
+Depois de calcular ou decidir, o computador precisa mostrar a resposta para o usuário (na tela, na impressora ou em um som).
+Bullet No Portugol: Usamos o comando escreva().
+Bullet Exemplo: escreva("Aprovado!") — Exibe a mensagem na tela.
