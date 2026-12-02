@@ -3,9 +3,9 @@
 ## Índice
 
 1. [Entrada, Processamento e saida](#entrada-processamentos-e-saida)
-    - [Entrada de dados](###entrada-de-dados)
-    - [Processamento](###processamento)
-    - [Saida de dados](###saída-de-dados)
+    - [Entrada de dados](#entrada-de-dados)
+    - [Processamento](#processamento)
+    - [Saida de dados](#saída-de-dados)
 2. [Variaveis e constantes](#variaveis-e-constantes)
 3. [Estrutura de um programa em portugol](#Estrutura-de-um-programa-em-portugol)
 ---
