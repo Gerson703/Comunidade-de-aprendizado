@@ -7,7 +7,7 @@
     - [Processamento](#processamento)
     - [Saida de dados](#saída-de-dados)
 2. [Variaveis e constantes](#variaveis-e-constantes)
-    - [O que é uma variável](#o-que-é-uma-variável-)
+    - [O que é uma variável](#o-que-é-uma-variável)
     - [O que é uma constante](#o-que-é-uma-constante)
 3. [Estrutura de um programa em portugol](#Estrutura-de-um-programa-em-portugol)
 ---
