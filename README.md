@@ -1,6 +1,6 @@
-![Logo da comunidade](/pictures/logo.jpeg)
-
 # Comunidade de aprendizado
+
+![Logo da comunidade](/pictures/logo.jpeg)
 
 Este repositório abriga ensimanetos em programação, nosso objetivo é ajudar os iniciantes a entender sobre esta area.
 
@@ -9,30 +9,41 @@ Para aprender aqui nessa comunidade, não precisa ter os conhecimentos já que v
 Esta é uma lista do que podes aprender.
 
 - ~~[Html5, Css3 e Javascript]()~~ Desenvolvimento web **Coming soon**
+
 - ~~[Python]()~~ Criação de scripts, ferramentas de automação ou uso no Backend **Coming soon**
+
 - ~~[Java]()~~ Desenvolvimento de softwares empresarias **Coming soon**
+
 - ~~[C, C]()~~ Games engine, Drivers, softwares para Windows ou Mac. **Coming soon**
+
 - [Portugol](/Algoritmo/Portugol/Page_1.md) Linguagem de algoritmo **Available**
 
 Também disponibilizamos a nossa biblioteca de **Framework** que podes utilizar em diferentes areas:
 
-#### Python Framework
+## Python Framework
 
 - ~~[Pandas]()~~ **Coming soon**
+
 - ~~[FastAPI]()~~ **Coming soon**
+
 - ~~[Flask]()~~ **Coming soon**
 
-#### Java Framework
+## Java Framework
 
 - ~~[Spring Boot]()~~ **Coming soon**
+
 - ~~[Quarkus]()~~ **Coming soon**
+
 - ~~[Jakarta]()~~ **Coming soon**
 
-#### Javascript Framework
+## Javascript Framework
 
 - ~~[React JS]()~~ **Coming soon**
+
 - ~~[Next.js]()~~ **Coming soon**
+
 - ~~[Express.js]()~~ **Coming soon**
+
 - ~~[NestJs]()~~ **Coming soon**
 
-**__Nota__**: Este repositório é recente e ainda não possui todos os conteúdos, pois lançamos novos conteúdos diariamente.
+**Nota**: Este repositório é recente e ainda não possui todos os conteúdos, pois lançamos novos conteúdos diariamente.
