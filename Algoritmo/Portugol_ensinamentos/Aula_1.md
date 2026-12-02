@@ -52,7 +52,7 @@ No Portugol: Usamos o comando ```escreva()```.
 
 Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
 
- ``` portugol
+ ```
  ## Resumo
  
  No portugol existe três etapas de decisão, **Entrada, Processamento e Saida**.
@@ -65,7 +65,7 @@ Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
  
  - **Saida**```escreva("texto" ou Valor)```: escreve o texto na tela indicado pelo usuario ou de uma variavel.
 ```
-## Variaveis e constantes
+# Variaveis e constantes
 
 ## **O que é uma Variável?**
 
