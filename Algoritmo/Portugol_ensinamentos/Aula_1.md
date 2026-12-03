@@ -9,12 +9,13 @@
 2. [Variaveis e constantes](#variaveis-e-constantes)
     - [O que é uma variável](#o-que-é-uma-variável)
     - [O que é uma constante](#o-que-é-uma-constante)
-3. [Estrutura de um programa em portugol](#Estrutura-de-um-programa-em-portugol)
+3. [Estrutura de um programa em portugol](#estrutura-de-um-programa-em-portugol)
+
 ---
 
 ## Entrada, processamentos e saida
 
-O cérebro de um computador funciona basicamente através de três etapas fundamentais: 
+O cérebro de um computador funciona basicamente através de três etapas fundamentais:
 
 - **Entrada** (receber dados)
 
@@ -32,11 +33,11 @@ A **Entrada** é o momento em que o programa recebe informações de fora (do te
 
 No Portugol: Usamos o comando ```leia()```.
   
-  - **Exemplo**: ```leia(nota)``` O computador pausa, espera você digitar um número e guarda esse valor dentro da caixa chamada nota.
+**Exemplo**: ```leia(nota)``` O computador pausa, espera você digitar um número e guarda esse valor dentro da caixa chamada nota.
 
 ### Processamento
 
-É aqui que o "cérebro" (a CPU) realmente trabalha. 
+É aqui que o "cérebro" (a CPU) realmente trabalha.
 
 O computador pega os dados guardados nas variáveis para fazer contas matemáticas ou tomar decisões lógicas baseadas em condições.
 
@@ -52,7 +53,7 @@ No Portugol: Usamos o comando ```escreva()```.
 
 Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
 
- ```
+ ``` text
  ## Resumo
  
  No portugol existe três etapas de decisão, **Entrada, Processamento e Saida**.
@@ -65,7 +66,8 @@ Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
  
  - **Saida**```escreva("texto" ou Valor)```: escreve o texto na tela indicado pelo usuario ou de uma variavel.
 ```
-# Variaveis e constantes
+
+## Variaveis e constantes
 
 ## **O que é uma Variável?**
 
@@ -101,7 +103,7 @@ Se você tentar alterar o valor dela durante o programa, o computador dá um err
 
 ## Estrutura de um programa em portugol
 
-Todo programa escrito em Portugol (seguindo o padrão do Portugol Studio) segue uma "esqueleto" ou estrutura padrão obrigatória. 
+Todo programa escrito em Portugol (seguindo o padrão do Portugol Studio) segue uma "esqueleto" ou estrutura padrão obrigatória.
 
 Pense nisso como as regras de formatação de uma redação: se faltar uma parte, o computador não entende.
 
