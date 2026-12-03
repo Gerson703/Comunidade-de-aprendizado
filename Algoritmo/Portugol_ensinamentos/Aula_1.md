@@ -1,19 +1,4 @@
-# O cerebro do computador(Dados e tomadas de decisao)
-
-## Índice
-
-1. [Entrada, Processamento e saida](#entrada-processamentos-e-saida)
-    - [Entrada de dados](#entrada-de-dados)
-    - [Processamento](#processamento)
-    - [Saida de dados](#saída-de-dados)
-2. [Variaveis e constantes](#variaveis-e-constantes)
-    - [O que é uma variável](#o-que-é-uma-variável)
-    - [O que é uma constante](#o-que-é-uma-constante)
-3. [Estrutura de um programa em portugol](#estrutura-de-um-programa-em-portugol)
-
----
-
-## Entrada, processamentos e saida
+# Entrada, processamentos e saida
 
 O cérebro de um computador funciona basicamente através de três etapas fundamentais:
 
@@ -25,7 +10,7 @@ O cérebro de um computador funciona basicamente através de três etapas fundam
 
 No Portugol, estruturamos essa lógica para que o computador saiba exatamente o que fazer.
 
-### Entrada de Dados
+## Entrada de Dados
 
 O computador não sabe nada até que você diga a ele.
 
@@ -35,7 +20,7 @@ No Portugol: Usamos o comando ```leia()```.
   
 **Exemplo**: ```leia(nota)``` O computador pausa, espera você digitar um número e guarda esse valor dentro da caixa chamada nota.
 
-### Processamento
+## Processamento
 
 É aqui que o "cérebro" (a CPU) realmente trabalha.
 
@@ -45,7 +30,7 @@ O computador pega os dados guardados nas variáveis para fazer contas matemátic
 
 - Tomadas de Decisão: O computador avalia se algo é verdadeiro ou falso para escolher qual caminho seguir. No Portugol, usamos as palavras ```se``` e ```senao```.
 
-### Saída de Dados
+## Saída de Dados
 
 Depois de calcular ou decidir, o computador precisa mostrar a resposta para o usuário (na tela, na impressora ou em um som).
 
@@ -53,7 +38,7 @@ No Portugol: Usamos o comando ```escreva()```.
 
 Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
 
- ``` text
+ ```$
  ## Resumo
  
  No portugol existe três etapas de decisão, **Entrada, Processamento e Saida**.
