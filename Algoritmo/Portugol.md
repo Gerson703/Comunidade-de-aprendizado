@@ -9,6 +9,7 @@
     - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_3.md#tipos-primitivos)
     - [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
     - [Estruturas condicionais](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
+    - [Exercícios de actividades](/Algoritmo/Portugol_ensinamentos/Caderno_actividades.md)
 3. Automatização e organização(Ciclos e estruturas de dados)
     - [Contadores e acumuladores]()
     - [Condições de paragem]()
