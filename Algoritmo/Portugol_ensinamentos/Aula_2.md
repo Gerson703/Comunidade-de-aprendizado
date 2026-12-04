@@ -31,3 +31,5 @@ Se você tentar alterar o valor dela durante o programa, o computador dá um err
 **No Portugol**: Usamos a palavra ```const``` antes de declarar o dado.
 
 **Exemplo**: ```const real PI = 3.1416```
+
+**nota**: o Portugol por ser uma linguagem escrita em português, suas variáveis também são escritas em português. 
