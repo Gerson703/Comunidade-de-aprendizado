@@ -12,6 +12,7 @@ Os tipos primitivos do Portugol definem quais valores uma variável pode armazen
 
 Exemplo prático
 ``` portugol
+programa
 {
     funcao inicio()
     {
