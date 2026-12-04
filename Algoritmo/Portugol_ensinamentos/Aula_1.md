@@ -51,6 +51,7 @@ Exemplo: ```escreva("Aprovado!")``` — Exibe a mensagem na tela.
  
  - **Saida**```escreva("texto" ou Valor)```: escreve o texto na tela indicado pelo usuario ou de uma variavel.
 ```
+
 ## Estrutura de um programa em portugol
 
 Todo programa escrito em Portugol (seguindo o padrão do Portugol Studio) segue uma "esqueleto" ou estrutura padrão obrigatória.
