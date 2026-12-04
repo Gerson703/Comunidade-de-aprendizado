@@ -7,7 +7,7 @@
     - [Entrada, processamento e saida](/Algoritmo/Portugol_ensinamentos/Aula_1.md#entrada-processamentos-e-saida)
     - [Variaveis e constantes](/Algoritmo/Portugol_ensinamentos/Aula_2.md#variaveis-e-constantes)
     - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_3.md#tipos-primitivos)
-    - [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
+    - [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_4.md#tabela-booleana)
     - [Estruturas condicionais](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
     - [Exercícios de actividades](/Algoritmo/Portugol_ensinamentos/Caderno_actividades.md)
 3. Automatização e organização(Ciclos e estruturas de dados)
