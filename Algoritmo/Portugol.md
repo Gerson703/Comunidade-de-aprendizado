@@ -4,7 +4,7 @@
 
 ## Índice
 
-### O cerebro do computador(Dados e tomadas de decisão)
+### O cerebro do computador(Dados e tomadas de decisão) Modulo P1
 
 - [Entrada, processamento e saida](/Algoritmo/Portugol_ensinamentos/Aula_1.md#entrada-processamentos-e-saida)
 
@@ -12,7 +12,7 @@
 
 - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_3.md#tipos-primitivos)
 
-- [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_4.md#tabela-booleana)
+- [Tabela Booleana](/Algoritmo/Portugol_ensina entos/Aula_4.md#tabela-booleana)
 
 - [Estruturas condicionais](/Algoritmo/Portugol_ensinamentos/Aula_5.md#estruturas_condicional)
 
