@@ -12,7 +12,7 @@
 
 - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_3.md#tipos-primitivos)
 
-- [Tabela Booleana](/Algoritmo/Portugol_ensina entos/Aula_4.md#tabela-booleana)
+- [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_4.md#tabela-booleana)
 
 - [Estruturas condicionais](/Algoritmo/Portugol_ensinamentos/Aula_5.md#estruturas_condicional)
 
