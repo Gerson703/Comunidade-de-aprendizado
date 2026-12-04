@@ -5,8 +5,8 @@
 Índice
 1. O cerebro do computador(Dados e tomadas de decisao)
     - [Entrada, processamento e saida](/Algoritmo/Portugol_ensinamentos/Aula_1.md#entrada-processamentos-e-saida)
-    - [Variaveis e constantes](/Algoritmo/Portugol_ensinamentos/Aula_1.md#variaveis-e-constantes)
-    - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
+    - [Variaveis e constantes](/Algoritmo/Portugol_ensinamentos/Aula_2.md#variaveis-e-constantes)
+    - [Tipos primitivos](/Algoritmo/Portugol_ensinamentos/Aula_3.md#tipos-primitivos)
     - [Tabela Booleana](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
     - [Estruturas condicionais](/Algoritmo/Portugol_ensinamentos/Aula_1.md)
 3. Automatização e organização(Ciclos e estruturas de dados)
